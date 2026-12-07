@@ -53,9 +53,3 @@
 - **Diploma, Computer Science** – Siliguri Government Polytechnic (2016 – 2019)
 - 📜 Data Analytics Job Simulation – Deloitte
 - 📜 Big Data Using Hadoop, PySpark & Kafka – EdYoda
-
-## 📈 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=nirabhrakoley&show_icons=true&locale=en&layout=compact" alt="Top languages" />
-</p>
